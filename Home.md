@@ -1,5 +1,7 @@
 ### /user
  >. 中文说明
+ >. 中文说明
+
 <pre>
    '_id' => '',
                 'name' => 'required;string 5,128',
