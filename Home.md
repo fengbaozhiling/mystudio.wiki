@@ -1,4 +1,4 @@
-Welcome to the mystudio wiki!
+### /user
 
 <pre>
    '_id' => '',
